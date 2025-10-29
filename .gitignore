@@ -1,0 +1,61 @@
+# Rust
+/target/
+**/*.rs.bk
+*.pdb
+
+# IDE
+.vscode/
+.idea/
+*.iml
+.fleet/
+.vs/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Build artifacts
+/dist/
+*.exe
+*.dll
+*.so
+*.dylib
+*.dSYM/
+
+# Windows build files
+*.obj
+*.lib
+*.exp
+*.ilk
+*.map
+
+# Archives
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tar.xz
+
+# Logs
+*.log
+picalizer.last.log
+
+# Test outputs
+/test_output/
+/output/
+output.jpg
+output.png
+output.webp
+
+# Pictures
+*.heic
+*.heif
+*.jpg
+*.jpeg
+*.png
+*.webp
