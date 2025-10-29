@@ -1,0 +1,45 @@
+[package]
+name = "picalizer-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+# Image I/O
+libheif-rs = { workspace = true }
+image = { workspace = true }
+mozjpeg = { workspace = true }
+webp = { workspace = true }
+
+# Image processing
+fast_image_resize = { workspace = true }
+lcms2 = { workspace = true }
+
+# Metadata
+kamadak-exif = { workspace = true }
+
+# Utilities
+thiserror = { workspace = true }
+anyhow = { workspace = true }
+rayon = { workspace = true }
+log = { workspace = true }
+
+[dev-dependencies]
+env_logger = { workspace = true }
+
+[[example]]
+name = "poc_heif_decode"
+path = "../../examples/poc_heif_decode.rs"
+
+[[example]]
+name = "test_decoder"
+path = "../../examples/test_decoder.rs"
+
+[[example]]
+name = "convert_heic_to_jpeg"
+path = "../../examples/convert_heic_to_jpeg.rs"
+
+[[example]]
+name = "universal_converter"
+path = "../../examples/universal_converter.rs"

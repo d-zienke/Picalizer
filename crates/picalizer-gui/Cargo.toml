@@ -1,0 +1,22 @@
+[package]
+name = "picalizer-gui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "picalizer-gui"
+path = "src/main.rs"
+
+[dependencies]
+picalizer-core = { path = "../picalizer-core" }
+
+# GUI
+iced = { workspace = true }
+rfd = "0.15"
+
+# Utilities
+anyhow = { workspace = true }
+log = { workspace = true }
+env_logger = { workspace = true }

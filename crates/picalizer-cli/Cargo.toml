@@ -1,0 +1,21 @@
+[package]
+name = "picalizer-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "picalizer"
+path = "src/main.rs"
+
+[dependencies]
+picalizer-core = { path = "../picalizer-core" }
+
+# CLI
+clap = { workspace = true }
+
+# Utilities
+anyhow = { workspace = true }
+log = { workspace = true }
+env_logger = { workspace = true }
